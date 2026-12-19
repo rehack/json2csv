@@ -8,6 +8,6 @@ build/
 dist/
 
 # 本地预览 / 临时文件
-preview.png
+/preview.png
 preview.miora
 *.log
