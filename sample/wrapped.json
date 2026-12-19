@@ -1,0 +1,39 @@
+{
+  "code": 0,
+  "message": "success",
+  "data": {
+    "total": 3,
+    "list": [
+      {
+        "sku": "A-001",
+        "title": "无线鼠标",
+        "price": 89.0,
+        "stock": 12,
+        "spec": {
+          "color": "黑",
+          "weight": "95g"
+        }
+      },
+      {
+        "sku": "A-002",
+        "title": "机械键盘",
+        "price": 399.0,
+        "stock": 5,
+        "spec": {
+          "color": "白",
+          "weight": "780g"
+        }
+      },
+      {
+        "sku": "A-003",
+        "title": "显示器支架",
+        "price": 159.0,
+        "stock": 0,
+        "spec": {
+          "color": "银",
+          "weight": "1.2kg"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# 构建产物（exe 用 Release 发布，不进源码仓库）
+build/
+dist/
+
+# 本地预览 / 临时文件
+preview.png
+preview.miora
+*.log

@@ -1,0 +1,1367 @@
+[
+  {
+    "id": 1001,
+    "name": "王小明",
+    "phone": "13800138000",
+    "level": "VIP",
+    "address": {
+      "province": "广东省",
+      "city": "深圳市",
+      "detail": "南山区科技园"
+    },
+    "tags": [
+      "老客户",
+      "高活跃"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO20260101",
+        "amount": 399.0
+      },
+      {
+        "orderNo": "SO20260102",
+        "amount": 1299.5
+      }
+    ],
+    "balance": 0,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1002,
+    "name": "李静",
+    "phone": "13900139000",
+    "level": "普通",
+    "address": {
+      "province": "浙江省",
+      "city": "杭州市"
+    },
+    "tags": [
+      "新注册"
+    ],
+    "orders": [],
+    "balance": 88.8,
+    "active": false,
+    "remark": "待回访"
+  },
+  {
+    "id": 1003,
+    "name": "用户0",
+    "phone": "13700000000",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000000",
+        "amount": 0.0
+      }
+    ],
+    "balance": 0.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1004,
+    "name": "用户1",
+    "phone": "13700000001",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000001",
+        "amount": 10.5
+      }
+    ],
+    "balance": 3.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1005,
+    "name": "用户2",
+    "phone": "13700000002",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000002",
+        "amount": 21.0
+      }
+    ],
+    "balance": 7.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1006,
+    "name": "用户3",
+    "phone": "13700000003",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000003",
+        "amount": 31.5
+      }
+    ],
+    "balance": 10.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1007,
+    "name": "用户4",
+    "phone": "13700000004",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000004",
+        "amount": 42.0
+      }
+    ],
+    "balance": 14.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1008,
+    "name": "用户5",
+    "phone": "13700000005",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000005",
+        "amount": 52.5
+      }
+    ],
+    "balance": 17.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1009,
+    "name": "用户6",
+    "phone": "13700000006",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000006",
+        "amount": 63.0
+      }
+    ],
+    "balance": 21.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1010,
+    "name": "用户7",
+    "phone": "13700000007",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000007",
+        "amount": 73.5
+      }
+    ],
+    "balance": 24.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1011,
+    "name": "用户8",
+    "phone": "13700000008",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000008",
+        "amount": 84.0
+      }
+    ],
+    "balance": 28.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1012,
+    "name": "用户9",
+    "phone": "13700000009",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000009",
+        "amount": 94.5
+      }
+    ],
+    "balance": 31.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1013,
+    "name": "用户10",
+    "phone": "13700000010",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000010",
+        "amount": 105.0
+      }
+    ],
+    "balance": 35.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1014,
+    "name": "用户11",
+    "phone": "13700000011",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000011",
+        "amount": 115.5
+      }
+    ],
+    "balance": 38.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1015,
+    "name": "用户12",
+    "phone": "13700000012",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000012",
+        "amount": 126.0
+      }
+    ],
+    "balance": 42.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1016,
+    "name": "用户13",
+    "phone": "13700000013",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000013",
+        "amount": 136.5
+      }
+    ],
+    "balance": 45.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1017,
+    "name": "用户14",
+    "phone": "13700000014",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000014",
+        "amount": 147.0
+      }
+    ],
+    "balance": 49.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1018,
+    "name": "用户15",
+    "phone": "13700000015",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000015",
+        "amount": 157.5
+      }
+    ],
+    "balance": 52.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1019,
+    "name": "用户16",
+    "phone": "13700000016",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000016",
+        "amount": 168.0
+      }
+    ],
+    "balance": 56.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1020,
+    "name": "用户17",
+    "phone": "13700000017",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000017",
+        "amount": 178.5
+      }
+    ],
+    "balance": 59.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1021,
+    "name": "用户18",
+    "phone": "13700000018",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000018",
+        "amount": 189.0
+      }
+    ],
+    "balance": 63.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1022,
+    "name": "用户19",
+    "phone": "13700000019",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000019",
+        "amount": 199.5
+      }
+    ],
+    "balance": 66.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1023,
+    "name": "用户20",
+    "phone": "13700000020",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000020",
+        "amount": 210.0
+      }
+    ],
+    "balance": 70.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1024,
+    "name": "用户21",
+    "phone": "13700000021",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000021",
+        "amount": 220.5
+      }
+    ],
+    "balance": 73.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1025,
+    "name": "用户22",
+    "phone": "13700000022",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000022",
+        "amount": 231.0
+      }
+    ],
+    "balance": 77.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1026,
+    "name": "用户23",
+    "phone": "13700000023",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000023",
+        "amount": 241.5
+      }
+    ],
+    "balance": 80.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1027,
+    "name": "用户24",
+    "phone": "13700000024",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000024",
+        "amount": 252.0
+      }
+    ],
+    "balance": 84.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1028,
+    "name": "用户25",
+    "phone": "13700000025",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000025",
+        "amount": 262.5
+      }
+    ],
+    "balance": 87.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1029,
+    "name": "用户26",
+    "phone": "13700000026",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000026",
+        "amount": 273.0
+      }
+    ],
+    "balance": 91.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1030,
+    "name": "用户27",
+    "phone": "13700000027",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000027",
+        "amount": 283.5
+      }
+    ],
+    "balance": 94.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1031,
+    "name": "用户28",
+    "phone": "13700000028",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000028",
+        "amount": 294.0
+      }
+    ],
+    "balance": 98.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1032,
+    "name": "用户29",
+    "phone": "13700000029",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000029",
+        "amount": 304.5
+      }
+    ],
+    "balance": 101.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1033,
+    "name": "用户30",
+    "phone": "13700000030",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000030",
+        "amount": 315.0
+      }
+    ],
+    "balance": 105.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1034,
+    "name": "用户31",
+    "phone": "13700000031",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000031",
+        "amount": 325.5
+      }
+    ],
+    "balance": 108.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1035,
+    "name": "用户32",
+    "phone": "13700000032",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000032",
+        "amount": 336.0
+      }
+    ],
+    "balance": 112.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1036,
+    "name": "用户33",
+    "phone": "13700000033",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000033",
+        "amount": 346.5
+      }
+    ],
+    "balance": 115.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1037,
+    "name": "用户34",
+    "phone": "13700000034",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000034",
+        "amount": 357.0
+      }
+    ],
+    "balance": 119.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1038,
+    "name": "用户35",
+    "phone": "13700000035",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000035",
+        "amount": 367.5
+      }
+    ],
+    "balance": 122.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1039,
+    "name": "用户36",
+    "phone": "13700000036",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000036",
+        "amount": 378.0
+      }
+    ],
+    "balance": 126.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1040,
+    "name": "用户37",
+    "phone": "13700000037",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000037",
+        "amount": 388.5
+      }
+    ],
+    "balance": 129.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1041,
+    "name": "用户38",
+    "phone": "13700000038",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000038",
+        "amount": 399.0
+      }
+    ],
+    "balance": 133.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1042,
+    "name": "用户39",
+    "phone": "13700000039",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000039",
+        "amount": 409.5
+      }
+    ],
+    "balance": 136.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1043,
+    "name": "用户40",
+    "phone": "13700000040",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000040",
+        "amount": 420.0
+      }
+    ],
+    "balance": 140.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1044,
+    "name": "用户41",
+    "phone": "13700000041",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000041",
+        "amount": 430.5
+      }
+    ],
+    "balance": 143.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1045,
+    "name": "用户42",
+    "phone": "13700000042",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000042",
+        "amount": 441.0
+      }
+    ],
+    "balance": 147.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1046,
+    "name": "用户43",
+    "phone": "13700000043",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000043",
+        "amount": 451.5
+      }
+    ],
+    "balance": 150.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1047,
+    "name": "用户44",
+    "phone": "13700000044",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000044",
+        "amount": 462.0
+      }
+    ],
+    "balance": 154.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1048,
+    "name": "用户45",
+    "phone": "13700000045",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000045",
+        "amount": 472.5
+      }
+    ],
+    "balance": 157.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1049,
+    "name": "用户46",
+    "phone": "13700000046",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000046",
+        "amount": 483.0
+      }
+    ],
+    "balance": 161.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1050,
+    "name": "用户47",
+    "phone": "13700000047",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000047",
+        "amount": 493.5
+      }
+    ],
+    "balance": 164.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1051,
+    "name": "用户48",
+    "phone": "13700000048",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000048",
+        "amount": 504.0
+      }
+    ],
+    "balance": 168.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1052,
+    "name": "用户49",
+    "phone": "13700000049",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000049",
+        "amount": 514.5
+      }
+    ],
+    "balance": 171.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1053,
+    "name": "用户50",
+    "phone": "13700000050",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000050",
+        "amount": 525.0
+      }
+    ],
+    "balance": 175.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1054,
+    "name": "用户51",
+    "phone": "13700000051",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000051",
+        "amount": 535.5
+      }
+    ],
+    "balance": 178.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1055,
+    "name": "用户52",
+    "phone": "13700000052",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000052",
+        "amount": 546.0
+      }
+    ],
+    "balance": 182.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1056,
+    "name": "用户53",
+    "phone": "13700000053",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000053",
+        "amount": 556.5
+      }
+    ],
+    "balance": 185.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1057,
+    "name": "用户54",
+    "phone": "13700000054",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000054",
+        "amount": 567.0
+      }
+    ],
+    "balance": 189.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1058,
+    "name": "用户55",
+    "phone": "13700000055",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000055",
+        "amount": 577.5
+      }
+    ],
+    "balance": 192.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1059,
+    "name": "用户56",
+    "phone": "13700000056",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000056",
+        "amount": 588.0
+      }
+    ],
+    "balance": 196.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1060,
+    "name": "用户57",
+    "phone": "13700000057",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000057",
+        "amount": 598.5
+      }
+    ],
+    "balance": 199.5,
+    "active": true,
+    "remark": null
+  },
+  {
+    "id": 1061,
+    "name": "用户58",
+    "phone": "13700000058",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000058",
+        "amount": 609.0
+      }
+    ],
+    "balance": 203.0,
+    "active": false,
+    "remark": null
+  },
+  {
+    "id": 1062,
+    "name": "用户59",
+    "phone": "13700000059",
+    "level": "普通",
+    "address": {
+      "province": "江苏省",
+      "city": "南京市"
+    },
+    "tags": [
+      "普通"
+    ],
+    "orders": [
+      {
+        "orderNo": "SO000059",
+        "amount": 619.5
+      }
+    ],
+    "balance": 206.5,
+    "active": true,
+    "remark": null
+  }
+]
