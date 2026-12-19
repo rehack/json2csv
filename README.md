@@ -33,7 +33,7 @@
 
 ### 方式一：exe（无需 Python）
 
-仓库不附带编译好的 exe，请按下面的「自己打包 exe」一节生成 `dist/JSON转CSV.exe` 后双击运行。首次运行 Windows SmartScreen 可能提示「未知发布者」，选择「更多信息 → 仍要运行」。
+从 [v1.0.1 Release](https://github.com/rehack/json2csv/releases/latest) 下载 `JSON.CSV.exe`，双击即可。首次运行 Windows SmartScreen 可能提示「未知发布者」，选择「更多信息 → 仍要运行」。
 
 也可以双击项目根目录的 `启动.bat`：有 exe 就优先用 exe，否则走源码模式。
 
